@@ -12,10 +12,10 @@ My First repository
 
 ---
 
-🎧### Favorite Movies
-1. **How to train your dragon**
-2. **The Purge**
-3. **Transformers**
+🎧### Upcomming Movies
+1. **Zootopia 2**
+2. **The Running Man**
+3. **Five Nights at Freddy's 2**
 
 ---
 
