@@ -1,3 +1,4 @@
-# app-dev
-My First repository
+# Capstone 1
+Repository for Capstone 1
+
 
